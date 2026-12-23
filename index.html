@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="gold">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eswar &amp; Akshitha · 27.12.26 · Bandar</title>
+<meta name="description" content="Eswar & Akshitha are getting married in Machilipatnam (Bandar) on Sunday 27 December 2026. Events, directions, food and everything to do in Bandar.">
+<!-- After deploying, replace images/hero.jpg below with the absolute URL (https://<user>.github.io/eswar-akshitha-wedding/images/hero.jpg) so WhatsApp shows the photo. -->
+<meta property="og:title" content="Eswar & Akshitha · 27.12.26 · Bandar">
+<meta property="og:description" content="Yes, it's actually happening. Events, directions, laddus and everything you need for the wedding in Machilipatnam.">
+<meta property="og:image" content="images/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#faf6ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============ THEMES ============ */
+:root, [data-theme="gold"] {
+  --bg:#faf6ef; --ink:#141414; --muted:#55504a; --card:#fffdf9; --line:#e6dccb;
+  --accent:#9e1f4f;          /* rose burgundy (flowers) — text-safe on bg */
+  --accent-2:#7a5c14;        /* antique gold — text-safe */
+  --block:#e9dcc0;           /* champagne fill */
+  --soft:#dce5e9;            /* drape mist */
+  --hero-bg:var(--bg); --hero-ink:var(--ink); --hero-accent:var(--accent);
+  --mq-bg:#9e1f4f; --mq-ink:#faf6ef;
+  --foot-bg:#141414; --foot-ink:#faf6ef; --foot-accent:#e9dcc0;
+}
+
+/* ============ BASE ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;transition:background .4s,color .4s}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+em,.it{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:99px;z-index:100}
+.skip:focus{left:8px}
+.todo{background:#ffe66d;color:#141414;padding:1px 6px;border-radius:4px;font-weight:600;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* ============ TOP BAR ============ */
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.logo{font-family:"Instrument Serif",serif;font-size:26px;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--accent);font-style:italic}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto;mask-image:linear-gradient(90deg,transparent,#000 12px,#000 calc(100% - 12px),transparent)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:13.5px;font-weight:500;text-decoration:none;padding:7px 12px;border-radius:99px;white-space:nowrap}
+.nav a:hover{background:var(--card)}
+.nav a.help{background:var(--ink);color:var(--bg)}
+
+/* ============ HERO ============ */
+.hero{background:var(--hero-bg);color:var(--hero-ink);transition:background .4s,color .4s;overflow:hidden}
+.hero{position:relative;background:radial-gradient(60% 70% at 78% 45%,#fff8e8 0%,transparent 70%),var(--hero-bg)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:64px 0 96px}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--hero-accent)}
+.kicker::before{content:"";width:28px;height:1.5px;background:currentColor}
+.names{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(68px,13vw,168px);line-height:.86;letter-spacing:-.02em;margin:18px 0 24px}
+.names .amp{display:block;font-style:italic;color:var(--hero-accent);font-size:.62em;line-height:1;padding-left:.6em}
+.oneliner{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(24px,2.6vw,31px);line-height:1.22;max-width:27ch;margin:0 0 34px;color:var(--ink)}
+.oneliner em{color:var(--accent)}
+/* invitation details strip */
+.facts{display:grid;grid-template-columns:auto auto auto;justify-content:start;width:fit-content;max-width:100%;margin:0 0 30px;padding:18px 0;list-style:none;border-top:1px solid color-mix(in srgb,var(--accent-2) 45%,transparent);border-bottom:1px solid color-mix(in srgb,var(--accent-2) 45%,transparent)}
+.facts li{padding:0 30px;border-left:1px solid color-mix(in srgb,var(--accent-2) 30%,transparent)}
+.facts li:first-child{padding-left:0;border-left:0}
+.facts b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--accent-2);margin-bottom:6px}
+.facts .v{display:block;font-family:"Instrument Serif",Georgia,serif;font-size:clamp(22px,2.2vw,28px);line-height:1;white-space:nowrap}
+.facts .s{display:block;font-size:13px;color:var(--muted);margin-top:5px;white-space:nowrap}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta .pill{padding:11px 20px;font-size:14.5px}
+.hero-media{position:relative;justify-self:center;width:100%;max-width:440px;margin:10px 40px 0 0}
+/* double gold arch outline */
+.hero-media::before,.hero-media::after{content:"";position:absolute;pointer-events:none;border:1px solid var(--accent-2)}
+.hero-media::before{inset:-14px;border-radius:264px 264px 34px 34px;opacity:.55}
+.hero-media::after{inset:-24px;border-radius:274px 274px 42px 42px;opacity:.22}
+.hero-media .frame{position:relative;border-radius:250px 250px 24px 24px;overflow:hidden;aspect-ratio:4/5;background:var(--block);box-shadow:0 30px 60px -20px rgba(80,50,20,.35)}
+.hero-media .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+/* soft warm glow at the bottom of the photo */
+.hero-media .frame::after{content:"";position:absolute;inset:auto 0 0 0;height:22%;background:linear-gradient(to top,rgba(122,92,20,.18),transparent)}
+/* combo insets: laughing polaroid + rings circle */
+.hero-media .laugh{position:absolute;right:-24%;top:3%;width:44%;margin:0;background:#fff;padding:8px 8px 30px;border-radius:4px;transform:rotate(6deg);box-shadow:0 18px 40px -12px rgba(60,40,20,.35);z-index:3}
+.hero-media .laugh img{width:100%;height:auto;aspect-ratio:700/827;object-fit:cover;display:block;border-radius:2px}
+.hero-media .laugh figcaption{position:absolute;left:0;right:0;bottom:5px;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:16px;color:#141414}
+.hero-media .rings{position:absolute;left:-18%;bottom:14%;width:40%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 18px 40px -12px rgba(60,40,20,.4),0 0 0 1px var(--accent-2);z-index:3;transform:rotate(-4deg)}
+.hero-media .rings img{width:100%;height:100%;object-fit:cover;object-position:42% 48%;display:block;transform:scale(1.45);transform-origin:40% 47%}
+/* fairy-light sparkles around the arch */
+.spark{position:absolute;width:var(--s,8px);height:var(--s,8px);border-radius:50%;background:#fff6d8;box-shadow:0 0 6px 2px #ffe7a3,0 0 18px 6px rgba(255,214,120,.45);animation:twinkle var(--d,3.2s) ease-in-out infinite;animation-delay:var(--dl,0s);pointer-events:none}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}
+.hero-media .stamp{position:absolute;left:-34px;top:12%;width:104px;height:104px;border-radius:50%;background:var(--hero-accent);color:#fff;display:grid;place-items:center;text-align:center;font-family:"Instrument Serif",serif;font-size:17px;line-height:1.05;transform:rotate(-12deg);box-shadow:0 10px 30px rgba(0,0,0,.18);outline:1px dashed rgba(255,255,255,.5);outline-offset:-8px;z-index:2}
+.hero-media .tag{position:absolute;right:-10px;bottom:-18px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-family:"Instrument Serif",serif;font-style:italic;font-size:18px;transform:rotate(3deg);box-shadow:0 8px 20px rgba(0,0,0,.08);z-index:2}
+
+/* ============ MARQUEE ============ */
+.marquee{background:var(--mq-bg);color:var(--mq-ink);transform:rotate(-2deg);margin:-26px -20px 30px;padding:16px 0;overflow:hidden;position:relative;z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.marquee .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee span{font-family:"Instrument Serif",serif;font-size:clamp(24px,3.4vw,38px);white-space:nowrap;padding-right:.6em}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ============ FOOD STRIP ============ */
+.food{padding:40px 0 24px}
+.food .head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.food h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1;margin:0}
+.food h2 em{color:var(--accent)}
+.food .head p{margin:0;color:var(--muted);font-size:15px}
+.plates{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;max-width:1000px;list-style:none;margin:0 auto;padding:0}
+.plate{text-align:center}
+.plate .pic{aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 14px 30px -12px rgba(60,40,20,.35),0 0 0 1px var(--line);background:var(--block);transition:transform .3s ease}
+.plate:nth-child(odd) .pic{transform:rotate(-3deg)}
+.plate:nth-child(even) .pic{transform:rotate(3deg) translateY(8px)}
+.plate:hover .pic{transform:rotate(0) scale(1.05)}
+.plate .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.plate .pic.card{display:grid;place-items:center;padding:14%;background:radial-gradient(circle at 30% 25%,#fff8e8,var(--block));}
+.plate .pic.card span{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(20px,2vw,26px);line-height:1;color:var(--accent-2)}
+.plate h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:22px;line-height:1.05;margin:16px 0 2px}
+.plate p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.35}
+.sides{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 12px;margin:44px auto 0;max-width:900px;text-align:center}
+.sides .lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--accent-2);margin-right:4px}
+.sides .chip{font-family:"Instrument Serif",serif;font-size:21px;line-height:1;padding:9px 18px;border-radius:99px;background:var(--card);border:1px solid color-mix(in srgb,var(--accent-2) 35%,transparent);box-shadow:0 6px 14px -8px rgba(60,40,20,.25)}
+.sides .chip:nth-child(odd){transform:rotate(-1.5deg)}
+.sides .chip:nth-child(even){transform:rotate(1.5deg)}
+.sides .quip{flex-basis:100%;font-family:"Instrument Serif",serif;font-style:italic;font-size:19px;color:var(--accent);margin-top:6px}
+@media (max-width:900px){
+  .plates{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;padding:6px 4px 18px;margin:0 -20px;padding-inline:20px;scrollbar-width:none}
+  .plates::-webkit-scrollbar{display:none}
+  .plate{flex:0 0 42%;scroll-snap-align:start}
+}
+@media (max-width:560px){ .plates{margin:0 -16px;padding-inline:22px;scroll-padding-inline:22px} .plate{flex-basis:40%} }
+
+/* ============ SECTIONS ============ */
+section{padding:72px 0}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:36px;flex-wrap:wrap}
+.sh .num{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;color:var(--accent)}
+.sh h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(44px,7vw,84px);line-height:.95;letter-spacing:-.015em;margin:0}
+.sh h2 em{color:var(--accent)}
+.sh p{flex-basis:100%;margin:6px 0 0;max-width:58ch;color:var(--muted);font-size:17px}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill.solid{background:var(--ink);color:var(--bg)}
+.pill.solid:hover{background:var(--accent);border-color:var(--accent)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ============ COUNTDOWN ============ */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 12px 20px;text-align:center}
+.count b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(46px,8vw,96px);line-height:1;font-variant-numeric:tabular-nums}
+.count small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.count div:first-child{background:var(--accent);color:#fff;border-color:transparent}
+.count div:first-child small{color:#fff;opacity:.85}
+.note{margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* ============ US / GALLERY ============ */
+.scrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px;padding:10px 6px}
+.polaroid{margin:0;background:#fff;padding:10px 10px 0;border-radius:4px;box-shadow:0 2px 4px rgba(0,0,0,.06),0 14px 30px rgba(0,0,0,.10);transition:transform .35s ease}
+.polaroid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px;background:var(--block)}
+.polaroid figcaption{font-family:"Instrument Serif",serif;font-style:italic;font-size:19px;line-height:1.2;padding:12px 4px 14px;color:#141414;text-align:center}
+.polaroid:nth-child(4n+1){transform:rotate(-3deg)}
+.polaroid:nth-child(4n+2){transform:rotate(2deg) translateY(14px)}
+.polaroid:nth-child(4n+3){transform:rotate(-1.5deg)}
+.polaroid:nth-child(4n){transform:rotate(3deg) translateY(10px)}
+.polaroid:hover{transform:rotate(0) scale(1.03);z-index:2;position:relative}
+.polaroid.wide{grid-column:span 2}
+.polaroid.wide img{aspect-ratio:16/10}
+.tape{position:relative}
+.tape::before{content:"";position:absolute;top:-12px;left:50%;width:78px;height:24px;transform:translateX(-50%) rotate(-4deg);background:color-mix(in srgb,var(--block) 75%,transparent);border-radius:2px}
+
+/* ============ PLAN ============ */
+.events{display:grid;gap:14px}
+.event{display:grid;grid-template-columns:150px 1fr auto;gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 26px}
+.event .when{font-family:"Instrument Serif",serif;font-size:30px;line-height:1}
+.event .when small{display:block;font-family:Inter,sans-serif;font-size:13px;line-height:1.6;color:var(--muted);margin-top:6px}
+.event h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:32px;margin:0 0 4px;line-height:1}
+.event p{margin:0;color:var(--muted);font-size:15px}
+.event.star{background:var(--ink);color:var(--bg);border-color:transparent}
+.event.star p,.event.star .when small{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.event.star .pill{border-color:var(--bg)}
+.event.star .pill:hover{background:var(--bg);color:var(--ink)}
+
+/* ============ BENTO CARDS ============ */
+.group{margin:44px 0 16px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2);display:flex;align-items:center;gap:12px}
+.group::after{content:"";flex:1;height:1px;background:var(--line)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.card{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.07)}
+.card.w3{grid-column:span 3}
+.card.w4{grid-column:span 4}
+.card.w6{grid-column:span 6}
+.card.tint{background:var(--soft)}
+.card.block{background:var(--block)}
+.card.inkc{background:var(--ink);color:var(--bg);border-color:transparent}
+.card.inkc .meta,.card.inkc p{color:color-mix(in srgb,var(--bg) 78%,transparent)}
+.card.inkc .quip{color:var(--bg)}
+.card.inkc .pill{border-color:var(--bg)}
+.card.inkc .pill:hover{background:var(--bg);color:var(--ink)}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(28px,3vw,36px);line-height:1;margin:2px 0 0}
+.card p{margin:0;font-size:15px;color:var(--muted)}
+.quip{font-family:"Instrument Serif",serif;font-style:italic;font-size:21px;line-height:1.2;color:var(--accent);margin-top:auto!important;padding-top:6px}
+.card .pill{align-self:flex-start;padding:6px 14px;font-size:13px}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px}
+.card .tags span{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:color-mix(in srgb,var(--card) 60%,transparent)}
+
+/* ============ STORY / TIMELINE ============ */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:150px;top:10px;bottom:10px;width:1.5px;background:var(--line)}
+.timeline li{display:grid;grid-template-columns:150px 1fr;gap:40px;padding:18px 0;position:relative}
+.timeline li::after{content:"";position:absolute;left:144px;top:32px;width:13px;height:13px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--bg)}
+.timeline .yr{font-family:"Instrument Serif",serif;font-size:clamp(30px,4vw,44px);line-height:1;text-align:right;padding-right:6px}
+.timeline .yr small{display:block;font-family:Inter,sans-serif;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.timeline h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;margin:0 0 6px;line-height:1.05}
+.timeline p{margin:0;color:var(--muted);max-width:62ch}
+.timeline li.solemn::after{background:var(--muted)}
+.timeline li.solemn .tlbody{border-left:3px solid var(--muted);padding-left:16px}
+.timeline li.now::after{background:var(--accent-2);width:17px;height:17px;left:142px;top:30px}
+
+.sweets{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+.sweet{border-radius:30px;padding:32px;background:var(--card);border:1px solid var(--line)}
+.sweet:first-child{background:var(--block)}
+.sweet h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:.95;margin:0 0 4px}
+.sweet .aka{font-style:italic;font-family:"Instrument Serif",serif;font-size:20px;margin:0 0 16px;opacity:.8}
+.sweet ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.sweet li{padding-left:22px;position:relative;font-size:15.5px}
+.sweet li::before{content:"✦";position:absolute;left:0;color:var(--accent);font-size:12px;top:3px}
+.sweet .big{font-family:"Instrument Serif",serif;font-style:italic;font-size:26px;line-height:1.15;margin:22px 0 0;color:var(--accent)}
+
+/* ============ GETTING HERE ============ */
+.travel{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.travel .card{grid-column:auto}
+.travel .ico{font-size:30px}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 24px}
+.faq summary{list-style:none;cursor:pointer;padding:20px 0;font-family:"Instrument Serif",serif;font-size:26px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:Inter,sans-serif;font-size:22px;width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--ink);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--ink);color:var(--bg)}
+.faq details p{margin:0 0 20px;color:var(--muted);max-width:64ch}
+
+/* ============ HELP ============ */
+.help-box{background:var(--accent);color:#fff;border-radius:34px;padding:44px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.help-box h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(46px,7vw,80px);margin:0;line-height:.95}
+.help-box p{margin:8px 0 0;opacity:.9}
+.help-box .pills{display:flex;flex-wrap:wrap;gap:10px;max-width:420px}
+.help-box .pill{border-color:#fff;color:#fff}
+.help-box .pill:hover{background:#fff;color:var(--accent)}
+
+/* ============ FOOTER ============ */
+footer{background:var(--foot-bg);color:var(--foot-ink);padding:80px 0 120px;margin-top:72px;overflow:hidden;transition:background .4s}
+footer .wrap{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center}
+footer img{width:200px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:120px 120px 16px 16px;transform:rotate(-3deg)}
+footer h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(60px,11vw,150px);line-height:.88;margin:0;letter-spacing:-.02em}
+footer h2 em{color:var(--foot-accent)}
+footer p{margin:22px 0 0;opacity:.8}
+
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:36px;padding:36px 0 64px}
+  .hero-media{max-width:360px;margin:20px auto 10px}
+  .scrap{grid-template-columns:repeat(2,1fr)}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .card,.card.w3,.card.w4{grid-column:span 1}
+  .card.w6,.card.wide-m{grid-column:span 2}
+  .travel{grid-template-columns:1fr}
+  .sweets{grid-template-columns:1fr}
+  .event{grid-template-columns:1fr;gap:10px}
+  .event .pill{justify-self:start}
+  .help-box{grid-template-columns:1fr;padding:32px}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 32px)}
+  .facts{grid-template-columns:1fr 1.35fr .9fr;width:100%}
+  .facts li{padding:0 12px}
+  .facts .v{font-size:20px}
+  .facts .s{font-size:11.5px;white-space:normal}
+  .facts b{font-size:10px;letter-spacing:.14em}
+  section{padding:56px 0}
+  .count{grid-template-columns:repeat(2,1fr);gap:10px}
+  .bento{grid-template-columns:1fr}
+  .card,.card.w3,.card.w4,.card.w6,.card.wide-m{grid-column:span 1}
+  .polaroid.wide{grid-column:span 2}
+  .scrap{gap:22px 14px}
+  .polaroid figcaption{font-size:16px;padding:10px 2px 12px}
+  .timeline::before{left:7px}
+  .timeline li{grid-template-columns:1fr;gap:6px;padding:16px 0 16px 34px}
+  .timeline li::after{left:1px;top:24px}
+  .timeline li.now::after{left:-1px;top:22px}
+  .timeline .yr{text-align:left}
+  .hero-media .stamp{width:78px;height:78px;font-size:13px;left:-12px;top:6%}
+  .hero-media .laugh{right:-12%;width:42%;padding:5px 5px 22px}
+  .hero-media .laugh figcaption{font-size:13px;bottom:3px}
+  .hero-media .rings{left:-10%;width:38%;border-width:4px}
+  .hero-media .tag{font-size:16px;right:4px}
+  footer img{width:150px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Eswar and Akshitha, back to top">E <span>&amp;</span> A</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#plan">The Plan</a>
+      <a href="#us">Us</a>
+      <a href="#explore">Explore</a>
+      <a href="#story">Story</a>
+      <a href="#eat">Eat</a>
+      <a href="#getting-here">Getting here</a>
+      <a href="#faq">FAQ</a>
+      <a href="#help" class="help">Help!</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Yes, it's actually happening</span>
+      <h1 class="names">Eswar <span class="amp">&amp;</span> Akshitha</h1>
+      <p class="oneliner">Two families, one big celebration, and a whole town famous for its <em>sweets</em>. You're invited.</p>
+      <ul class="facts">
+        <li><b>When</b><span class="v">27 Dec 2026</span><span class="s">Sunday</span></li>
+        <li><b>Where</b><span class="v">Machilipatnam</span><span class="s">Andhra Pradesh</span></li>
+        <li><b>a.k.a.</b><span class="v">Bandar</span><span class="s">Persian for "port"</span></li>
+      </ul>
+      <div class="cta">
+        <a class="pill solid" href="#plan">See the plan →</a>
+        <a class="pill" href="#getting-here">How to get here</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="frame">
+        <img src="images/hero.jpg" width="1200" height="1500" alt="Eswar and Akshitha sitting together on a white sofa under a gold A&amp;E monogram, wearing flower garlands, Akshitha in a magenta and mustard silk saree" fetchpriority="high">
+      </div>
+      <div class="stamp" aria-hidden="true">27<br>.12<br>.26</div>
+      <figure class="laugh"><img src="images/hero-laugh.jpg" width="700" height="827" alt="Akshitha laughing and hiding her face behind her hand while Eswar smiles at her"><figcaption>Caught giggling.</figcaption></figure>
+      <div class="rings"><img src="images/hero-rings.jpg" width="700" height="702" alt="Close-up of the two engagement rings held up between two hands, one decorated with mehendi"></div>
+      <div class="tag" aria-hidden="true">Exhibits A, B &amp; C</div>
+      <span class="spark" style="top:4%;left:12%;--s:7px;--d:2.8s"></span>
+      <span class="spark" style="top:-3%;left:46%;--s:9px;--d:3.6s;--dl:.6s"></span>
+      <span class="spark" style="top:6%;right:8%;--s:6px;--d:3s;--dl:1.2s"></span>
+      <span class="spark" style="top:62%;right:-6%;--s:10px;--d:4s;--dl:.3s"></span>
+      <span class="spark" style="top:78%;right:-4%;--s:6px;--d:3.3s;--dl:1.8s"></span>
+      <span class="spark" style="top:26%;left:-7%;--s:8px;--d:3.8s;--dl:.9s"></span>
+      <span class="spark" style="top:42%;left:-5%;--s:5px;--d:2.6s;--dl:1.5s"></span>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Save the date ✦ Bring your appetite ✦ Bandar laddu or bust ✦ Dance like the uncles aren't watching ✦ 27.12.26 ✦&nbsp;</span>
+    <span>Save the date ✦ Bring your appetite ✦ Bandar laddu or bust ✦ Dance like the uncles aren't watching ✦ 27.12.26 ✦&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============ FOOD STRIP ============ -->
+<section class="food" aria-labelledby="h-food">
+  <div class="wrap">
+    <div class="head rv"><h2 id="h-food">Andhra, <em>on a plate</em></h2><p>A few local legends you'll bump into this trip.</p></div>
+    <ul class="plates rv">
+      <li class="plate"><div class="pic"><img src="images/food-idli.jpg" width="427" height="427" loading="lazy" alt="Two soft idlis with sambar and chutney"></div><h3>Idli</h3><p>The soft launch.</p></li>
+      <li class="plate"><div class="pic"><img src="images/food-dosa.jpg" width="427" height="427" loading="lazy" alt="A tall cone-shaped dosa on a steel plate"></div><h3>Dosa</h3><p>Crispy, tall, a total show-off.</p></li>
+      <li class="plate"><div class="pic"><img src="images/food-biryani.jpg" width="367" height="367" loading="lazy" alt="A bowl of vegetable biryani with a side of raita"></div><h3>Gutti Vankaya Biryani</h3><p>Brinjal and biryani in one pot. Trust the process.</p></li>
+      <li class="plate"><div class="pic"><img src="images/food-bajji.jpg" width="427" height="427" loading="lazy" alt="Stuffed mirchi bajji with a bowl of chutney"></div><h3>Mirchi Bajji</h3><p>Spicy. You were warned.</p></li>
+      <li class="plate"><div class="pic"><img src="images/food-jamun.jpg" width="554" height="554" loading="lazy" alt="A bowl of gulab jamun topped with sliced nuts"></div><h3>Gulab Jamun</h3><p>Soaked in syrup, zero regrets.</p></li>
+    </ul>
+    <div class="sides rv" aria-label="Also on the table">
+      <span class="lbl">The supporting cast</span>
+      <span class="chip">Mango Dal</span>
+      <span class="chip">Sambar</span>
+      <span class="chip">Rasam</span>
+      <span class="chip">Ulavacharu</span>
+      <span class="quip">Pour generously over rice. Repeat.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 COUNTDOWN ============ -->
+<section id="countdown" aria-labelledby="h-count">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(01)</span><h2 id="h-count">The <em>countdown</em></h2>
+      <p>Time left to book tickets, iron the outfit and practise saying "Machilipatnam" in one go.</p></div>
+    <div class="count rv" role="timer" aria-live="off" aria-label="Time until the wedding">
+      <div><b id="cd-d">--</b><small>Days</small></div>
+      <div><b id="cd-h">--</b><small>Hours</small></div>
+      <div><b id="cd-m">--</b><small>Minutes</small></div>
+      <div><b id="cd-s">--</b><small>Seconds</small></div>
+    </div>
+    <p class="note rv">Counting down to the sumuhurtham: 3:08 AM IST, Sunday night (technically Monday 28 Dec).</p>
+  </div>
+</section>
+
+<!-- ============ 02 US ============ -->
+<section id="us" aria-labelledby="h-us">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(02)</span><h2 id="h-us">Us, <em>allegedly</em></h2>
+      <p>Evidence from the engagement. The photographer said "natural." We tried.</p></div>
+    <div class="scrap">
+      <figure class="polaroid tape rv"><img src="images/g1.jpg" width="700" height="900" loading="lazy" alt="Eswar and Akshitha standing together in flower garlands, both smiling at the camera"><figcaption>Garland game: strong.</figcaption></figure>
+      <figure class="polaroid rv"><img src="images/g3.jpg" width="710" height="900" loading="lazy" alt="Eswar and Akshitha holding up the engagement ring toward the camera"><figcaption>Showing off the hardware.</figcaption></figure>
+      <figure class="polaroid rv"><img src="images/g5.jpg" width="710" height="900" loading="lazy" alt="Akshitha in a coral and green pattu outfit, holding bananas and flowers for the pooja"><figcaption>Pooja-ready. Camera-ready.</figcaption></figure>
+      <figure class="polaroid tape rv"><img src="images/g6.jpg" width="685" height="900" loading="lazy" alt="Eswar in an ivory brocade jacket over a teal kurta, smiling"><figcaption>Bananas in hand, composure intact.</figcaption></figure>
+      <figure class="polaroid rv"><img style="object-position:58% 50%" src="images/g2.jpg" width="900" height="739" loading="lazy" alt="Eswar placing the ring on Akshitha's finger in front of the floral stage"><figcaption>The ring went on. Nobody fainted.</figcaption></figure>
+      <figure class="polaroid rv"><img src="images/g7.jpg" width="468" height="900" loading="lazy" alt="Akshitha resting her head on Eswar's shoulder"><figcaption>Rehearsing for the group photos.</figcaption></figure>
+      <figure class="polaroid rv"><img src="images/g8.jpg" width="860" height="900" loading="lazy" alt="Eswar and Akshitha cutting a cake while friends clap behind them"><figcaption>Cake first, questions later.</figcaption></figure>
+      <figure class="polaroid tape rv"><img src="images/g4.jpg" width="713" height="900" loading="lazy" alt="Akshitha looking up at Eswar and smiling while he grins at the camera"><figcaption>Smiling on cue. Mostly.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 THE PLAN ============ -->
+<section id="plan" aria-labelledby="h-plan">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(03)</span><h2 id="h-plan">The <em>plan</em></h2>
+      <p>Where to be and when to be there, so nobody's aunt has to say anything.</p></div>
+    <h3 class="group rv">We make it official</h3>
+    <div class="events">
+      <article class="event rv">
+        <div class="when">26 Dec<small>Saturday · 9 AM</small></div>
+        <div><h3>Pelli Koduku Function</h3><p>The groom gets the full treatment. The first ritual of the weekend.</p><p>Our residence, Bhaskarapuram</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://maps.app.goo.gl/WRordieLdDp5dhrf6">Map ↗</a>
+      </article>
+      <article class="event rv">
+        <div class="when">26 Dec<small>Saturday · 6:30 PM onwards</small></div>
+        <div><h3>Night Before the Knot</h3><p>The first evening together before the big day.</p><p>S.V.P. Kalyana Vedika, opp. Trishakti Peetham, Bhaskarapuram</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=SVP%20Kalyana%20Vedika%2C%20Bhaskarapuram%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="event rv">
+        <div class="when">27 Dec<small>Sunday · starts 9 – 10 AM</small></div>
+        <div><h3>Haldi</h3><p>Turmeric everywhere. Yellow preferred.</p><p>Revenue Kalyana Mandapam, Zilla Court Centre</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Revenue%20Kalyana%20Mandapam%2C%20Zilla%20Court%20Centre%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="event rv">
+        <div class="when">27 Dec<small>Sunday · 6:30 PM onwards</small></div>
+        <div><h3>Pradhanam</h3><p>Rituals first, then come say hi before the big moment.</p><p>Revenue Kalyana Mandapam, Zilla Court Centre</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Revenue%20Kalyana%20Mandapam%2C%20Zilla%20Court%20Centre%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="event star rv">
+        <div class="when">27 Dec<small>Sunday night · rituals from 11:45 PM</small></div>
+        <div><h3>Marriage</h3><p>Rituals begin around 11:45 PM. Sumuhurtham at 3:08 AM, on the night of 27 December. Makha Nakshatram, Tula Lagnam. The reason we're all here.</p><p>Revenue Kalyana Mandapam, Zilla Court Centre</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Revenue%20Kalyana%20Mandapam%2C%20Zilla%20Court%20Centre%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="event rv">
+        <div class="when">28 Dec<small>Monday · starts 8 – 9 AM</small></div>
+        <div><h3>Sri Satyanarayana Swamy Vratham</h3><p>The newlyweds' first pooja together.</p><p>Our residence, Bhaskarapuram</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://maps.app.goo.gl/WRordieLdDp5dhrf6">Map ↗</a>
+      </article>
+      <article class="event rv">
+        <div class="when">28 Dec<small>Monday · 11:30 AM onwards</small></div>
+        <div><h3>Reception &amp; Lunch</h3><p>Celebrate the newlyweds over a grand lunch.</p><p>S.V.P. Kalyana Vedika, opp. Trishakti Peetham, Bhaskarapuram</p></div>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=SVP%20Kalyana%20Vedika%2C%20Bhaskarapuram%2C%20Machilipatnam">Map ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 EXPLORE ============ -->
+<section id="explore" aria-labelledby="h-explore">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(04)</span><h2 id="h-explore">Explore <em>Bandar</em></h2>
+      <p>Got a free morning between functions? Here's what's worth the auto ride, and what to take home.</p></div>
+
+    <h3 class="group rv">In town</h3>
+    <div class="bento">
+      <article class="card w4 tint rv">
+        <div class="meta"><span>Beach</span><span>~11 km</span></div>
+        <h3>Manginapudi Beach</h3>
+        <p>Dark, almost black sand and shallow water that goes a long way out. A black-and-white striped lighthouse has stood here since 1858. Also called "Datta Rameshwaram" after the Dattatreya temple built there.</p>
+        <div class="tags"><span>Quad bikes</span><span>Sand karting</span><span>Horse rides</span><span>Fried fish stalls</span><span>6 AM – 6 PM</span><span>Free entry</span></div>
+        <p><strong>What visitors say:</strong> mixed reviews. People love the activities and the fried fish, and complain about basic facilities, so carry water. Head back before sunset.</p>
+        <p class="quip">Sunrise here &gt; your morning alarm.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Manginapudi%20Beach%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="card w2 rv">
+        <div class="meta"><span>Temple</span><span>Chilakalapudi</span></div>
+        <h3>Panduranga Swamy Temple</h3>
+        <p>Built in 1929, with the deity and sanctum modelled on Pandharpur. Chilakalapudi is also known for rolled-gold jewellery.</p>
+        <p class="quip">Pandharpur vibes, coastal edition.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Panduranga%20Swamy%20Temple%2C%20Chilakalapudi%2C%20Machilipatnam">Map ↗</a>
+      </article>
+    </div>
+
+    <h3 class="group rv">Shopping &amp; souvenirs</h3>
+    <div class="bento">
+      <article class="card w3 block rv">
+        <div class="meta"><span>Jewellery · Bandar's own</span><span>Chilakalapudi</span></div>
+        <h3>1 Gram Gold Jewellery</h3>
+        <p>Bandar is famous for 1 gram gold and imitation jewellery: necklaces, bangles, earrings and temple-style sets that look like the real thing at a fraction of the price. It's made here, sold across India and exported abroad, so buy it at the source.</p>
+        <div class="tags"><span>Necklaces</span><span>Bangles</span><span>Earrings</span><span>Temple jewellery</span></div>
+        <p class="quip">All the shine, none of the locker.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Chilakalapudi%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="card w3 tint rv">
+        <div class="meta"><span>Craft · GI-tagged 2013</span><span>Pedana · ~8–13 km</span></div>
+        <h3>Pedana Kalamkari</h3>
+        <p>The home of Machilipatnam-style Kalamkari: hand block-printed with natural dyes. Watch the artisans at work and buy sarees, dupattas, dress materials, bedcovers and carpets straight from the workshops.</p>
+        <div class="tags"><span>Sarees</span><span>Dupattas</span><span>Dress materials</span><span>Bedcovers</span><span>Carpets</span></div>
+        <p class="quip">The souvenir that beats a fridge magnet.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pedana%20Kalamkari%2C%20Pedana">Map ↗</a>
+      </article>
+    </div>
+
+    <h3 class="group rv">History buff corner</h3>
+    <div class="bento">
+      <article class="card w3 rv">
+        <div class="meta"><span>History</span><span>Valandapalem</span></div>
+        <h3>Dutch Cemetery</h3>
+        <p>Maintained by the ASI, with modern signs explaining several of the tombstone inscriptions.</p>
+        <p class="quip">400 years of gossip, carved in stone.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Dutch%20Cemetery%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="card w3 inkc rv">
+        <div class="meta"><span>History</span><span>Bandar Kota</span></div>
+        <h3>Bandar Fort ruins &amp; St. Mary's Church</h3>
+        <p>Little remains of the Dutch fort and armoury, but they hint at the port's glory days. St. Mary's has an old European cemetery that's still in use. The 1864 cyclone memorial is nearby.</p>
+        <p class="quip">Ruins, but make it romantic.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=St.%20Mary%27s%20Church%2C%20Machilipatnam">Map ↗</a>
+      </article>
+    </div>
+
+    <h3 class="group rv">Short drives</h3>
+    <div class="bento">
+      <article class="card rv">
+        <div class="meta"><span>Temple</span><span>~20–30 km</span></div>
+        <h3>Dokiparru</h3>
+        <p>Sri Bhu Sametha Venkateswara Swamy temple, Gudlavalleru mandal. Calm, and surrounded by paddy fields.</p>
+        <p class="quip">Peace and quiet, as promised.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sri%20Bhu%20Sametha%20Venkateswara%20Swamy%20Temple%2C%20Dokiparru">Map ↗</a>
+      </article>
+      <article class="card tint rv">
+        <div class="meta"><span>Temple</span><span>~30 km</span></div>
+        <h3>Mopidevi</h3>
+        <p>Sri Subrahmanyeswara Swamy temple. Pair it with Hamsaladeevi on the same drive.</p>
+        <p class="quip">Two stops, one tank of fuel.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sri%20Subrahmanyeswara%20Swamy%20Temple%2C%20Mopidevi">Map ↗</a>
+      </article>
+      <article class="card wide-m rv">
+        <div class="meta"><span>Sangamam</span><span>Near Avanigadda</span></div>
+        <h3>Hamsaladeevi</h3>
+        <p>"Swan Island", where the Krishna meets the Bay of Bengal. Home to the old Sri Venugopalaswamy temple.</p>
+        <p class="quip">River, meet sea. Sea, meet river.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hamsaladeevi">Map ↗</a>
+      </article>
+    </div>
+
+    <h3 class="group rv">Worth a whole day</h3>
+    <div class="bento">
+      <article class="card w6 block rv">
+        <div class="meta"><span>Temple · Konaseema district</span><span>Full-day trip</span></div>
+        <h3>Vadapalli Venkanna Temple</h3>
+        <p>"Konaseema Tirupati", on the Godavari about 10 km from Ravulapalem. It's not near Bandar, so do it as a full day, ideally on the way towards Rajahmundry. Traditional dress only: no T-shirts or jeans.</p>
+        <p class="quip">Leave the jeans at the hotel. Seriously.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Vadapalli%20Venkateswara%20Swamy%20Temple%2C%20Vadapalli">Map ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 THE BANDAR STORY ============ -->
+<section id="story" aria-labelledby="h-story">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(05)</span><h2 id="h-story">The Bandar <em>story</em></h2>
+      <p>This sleepy coastal town once shipped diamonds to Europe. Here's the short version, so you can impress the uncles at lunch.</p></div>
+
+    <ol class="timeline">
+      <li class="rv"><div class="yr">3rd c. BC<small>Ancient times</small></div><div class="tlbody">
+        <h3>Maisolos, a.k.a. Masalia</h3>
+        <p>That's what Bandar was called in Satavahana times. Muslin shipped from here sold in Roman cities for about an ounce of gold, and Roman coins have turned up in excavations nearby. Southeast Asian Buddhist texts call the port "Manjarika."</p></div></li>
+      <li class="rv"><div class="yr">1300s<small>The name</small></div><div class="tlbody">
+        <h3>Why "Bandar"?</h3>
+        <p>One theory says Arab merchants who settled here in the 14th century gave it the name Machilipatnam. "Bandar" is Persian for port, which is why everyone calls it Bandar.</p></div></li>
+      <li class="rv"><div class="yr">1512–43<small>The golden age</small></div><div class="tlbody">
+        <h3>Diamonds, darling</h3>
+        <p>Sultan Quli Qutb Shah of Golconda captured and developed the port. Under the Qutb Shahis, Bandar became the hub of the international diamond trade, shipping the famous Golconda diamonds from the Krishna valley to Europe. Golconda to Bandar took 7 days; Goa or Dabhol took 14.</p></div></li>
+      <li class="rv"><div class="yr">~1650<small>Big city energy</small></div><div class="tlbody">
+        <h3>As big as Hyderabad</h3>
+        <p>Bandar's population was about the same as Hyderabad's or Surat's. It was a big deal.</p></div></li>
+      <li class="rv"><div class="yr">1600s<small>Everyone shows up</small></div><div class="tlbody">
+        <h3>The Dutch, the English, the French…</h3>
+        <p>The Dutch ("Vallandulu" locally) arrived in the early 1600s, followed by the English, French and Portuguese, all trading textiles. The Dutch built a fort, an armoury and a cemetery, and set up the shed-style Kalamkari workshops you can still see in Pedana. Neighbourhoods like Valandapalem and English Palem still carry the names.</p></div></li>
+      <li class="rv"><div class="yr">1863<small>A new hope</small></div><div class="tlbody">
+        <h3>The canal</h3>
+        <p>The Vijayawada–Machilipatnam canal opened and promised a revival…</p></div></li>
+      <li class="rv solemn"><div class="yr">1864<small>1 November</small></div><div class="tlbody">
+        <h3>The storm</h3>
+        <p>A massive cyclone and storm surge struck the town, killing an estimated 30,000 people. It was the decisive blow to the port's glory. A memorial stands in the Catholic burial ground near Bandar Kota.</p></div></li>
+      <li class="rv now"><div class="yr">Today<small>&amp; 27.12.26</small></div><div class="tlbody">
+        <h3>Small town, big appetite</h3>
+        <p>District headquarters of Krishna district: a small, friendly coastal town known for laddus, halwa, badam milk, Kalamkari and a black-sand beach. And on 27.12.26, for a wedding.</p></div></li>
+    </ol>
+
+    <div class="sweets" id="sweets">
+      <article class="sweet rv">
+        <h3>Bandar Laddu</h3>
+        <p class="aka">a.k.a. Thokkudu Laddu</p>
+        <ul>
+          <li>Besan (Bengal gram flour), jaggery syrup and ghee. "Thokkudu" refers to the pounding that gives it its texture.</li>
+          <li>The recipe arrived after 1857 with Rajasthani families who migrated to Bandar, and the locals made it their own.</li>
+          <li>GI-tagged in 2017 (application no. 433), won by the Brundavanapura Bandar Laddu Manufacturers' Welfare Association, led by Gowra Venkateswara Rao of Mallayya Sweets.</li>
+          <li>Genuine Bandar Laddu can only be made in Machilipatnam and nearby Pedana, Guduru and Nidumolu.</li>
+          <li>Telugu families around the world, even in the US, get boxes sent over.</li>
+        </ul>
+        <p class="big">Pounded by hand. Protected by law. Eaten by the box.</p>
+      </article>
+      <article class="sweet rv">
+        <h3>Bandar Halwa</h3>
+        <p class="aka">The slow one</p>
+        <ul>
+          <li>Wheat milk (extracted from wheat flour), jaggery syrup, cashews and ghee.</li>
+          <li>Traditionally cooked for about 7 hours on a husk-burner mud stove, and around 8 hours for big batches.</li>
+        </ul>
+        <p class="big">Seven hours of stirring. Seven seconds to finish a piece.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 EAT ============ -->
+<section id="eat" aria-labelledby="h-eat">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(06)</span><h2 id="h-eat">Eat like you <em>mean it</em></h2>
+      <p>The wedding will feed you. These are for the gaps between meals (yes, there will be gaps).</p></div>
+    <div class="bento">
+      <article class="card w4 block rv">
+        <div class="meta"><span>Gandhi Nagar · since 1972</span><span>★ 4.6 · ~700 ratings</span></div>
+        <h3>Apsara Badam Milk</h3>
+        <p>Around ₹70 a glass. Get it chilled with almond flakes.</p>
+        <p class="quip">One glass is never one glass.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Apsara%20Badam%20Milk%2C%20Gandhi%20Nagar%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="card w2 rv">
+        <div class="meta"><span>Street food</span><span>Evenings</span></div>
+        <h3>Masala Bajji</h3>
+        <p>Big chillies fried in besan batter, then slit and stuffed with spiced onion and lemon. Find them on the evening carts: there are plenty of stalls around Lakshmi Talkies Centre.</p>
+        <p class="quip">Spice level: you'll find out.</p>
+      </article>
+      <article class="card w2 tint rv">
+        <div class="meta"><span>Sweets</span><span>Old sweet shops</span></div>
+        <h3>Bandar Laddu &amp; Halwa</h3>
+        <p>Buy from the old sweet shops. Read <a href="#sweets">the backstory</a> first so you can lecture your relatives.</p>
+        <p class="quip">Coming home without a box is not an option.</p>
+      </article>
+      <article class="card w2 rv">
+        <div class="meta"><span>Main circle</span><span>Evening stroll</span></div>
+        <h3>Koneru Centre</h3>
+        <p>Most of the town's badam milk shops cluster here, so it's a good spot for an evening stroll.</p>
+        <p class="quip">All roads lead to Koneru.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Koneru%20Centre%2C%20Machilipatnam">Map ↗</a>
+      </article>
+      <article class="card w2 inkc rv">
+        <div class="meta"><span>Meals</span><span>Travel-guide picks</span></div>
+        <h3>RK Paradise &amp; RK Mess</h3>
+        <p>RK Paradise for non-veg, RK Mess for a traditional Andhra veg meal. In a coastal town, fish curry and prawns are worth ordering anywhere.</p>
+        <p class="quip">Nap scheduled for immediately after.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=RK%20Paradise%2C%20Machilipatnam">Map ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 GETTING HERE ============ -->
+<section id="getting-here" aria-labelledby="h-travel">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(07)</span><h2 id="h-travel">Getting <em>here</em></h2>
+      <p>Bandar is at the end of the line, literally. It's worth it.</p></div>
+    <div class="travel">
+      <article class="card rv">
+        <div class="ico" aria-hidden="true">✈︎</div>
+        <div class="meta"><span>By air</span><span>~70 km</span></div>
+        <h3>Vijayawada Airport</h3>
+        <p>Fly into Vijayawada International Airport (Gannavaram), then take a taxi or bus to Bandar.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Vijayawada%20International%20Airport%2C%20Gannavaram">Map ↗</a>
+      </article>
+      <article class="card tint rv">
+        <div class="ico" aria-hidden="true">🚆</div>
+        <div class="meta"><span>By train</span><span>Best bet · ~70 km</span></div>
+        <h3>Vijayawada Junction</h3>
+        <p>The better option: one of India's busiest junctions, with trains from almost everywhere. From there it's about 1.5 hours to Bandar by taxi or bus. A few trains do run on to Machilipatnam station if the timing suits you.</p>
+        <a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Vijayawada%20Junction%20railway%20station">Map ↗</a>
+      </article>
+      <article class="card rv">
+        <div class="ico" aria-hidden="true">🛣️</div>
+        <div class="meta"><span>By road</span><span>NH 65</span></div>
+        <h3>Drive or bus</h3>
+        <p>NH 65 runs Hyderabad → Vijayawada → Machilipatnam. Regular buses run from Vijayawada, a short ride from the railway station.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 FAQ ============ -->
+<section id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="sh rv"><span class="num">(08)</span><h2 id="h-faq">Asked <em>frequently</em></h2>
+      <p>Mostly by the same three relatives.</p></div>
+    <div class="faq rv">
+      <details><summary>What's the weather like?</summary><p>Late December is the nicest time of year on this coast: mild and pleasant. Pack light and leave the sweaters at home.</p></details>
+      <details><summary>What should I wear?</summary><p>Whatever makes you feel fabulous. No dress codes, though yellow is preferred for the Haldi. For temples, go traditional and modest.</p></details>
+      <details><summary>Will there be enough food?</summary><p>It's a Telugu wedding. "Enough" isn't the problem. "Too much" is the problem.</p></details>
+      <details><summary>Wait, the muhurtham is at 3:08 AM?</summary><p>Yes. Come on Sunday evening, 27 December, and stay up with us: 3:08 AM is the early hours of Monday the 28th. Don't turn up on Monday night.</p></details>
+      <details><summary>Should I bring a gift?</summary><p>No gifts, please. Your presence is plenty.</p></details>
+      <details><summary>Where do I stay?</summary><p><span class="todo">TODO: accommodation details</span> Bandar has few hotels, so Vijayawada (about 1.5 hrs away) is a good backup.</p></details>
+      <details><summary>Why does everyone call it "Bandar"?</summary><p>"Bandar" is Persian for port. Bandar was a major port for centuries: under the Qutb Shahis, Golconda diamonds shipped to Europe from here. <a href="#story">Full story ↑</a></p></details>
+      <details><summary>Can I skip the events and just eat bajji?</summary><p>Technically yes. Emotionally, no.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HELP ============ -->
+<section id="help" aria-labelledby="h-help">
+  <div class="wrap">
+    <div class="help-box rv">
+      <div><h2 id="h-help">Help!</h2><p>Lost, late or hungry? Call the family.</p></div>
+      <div class="pills">
+        <a class="pill" href="tel:+919515290529">📞 95152 90529</a>
+        <a class="pill" href="tel:+917753969435">📞 77539 69435</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/footer.jpg" width="600" height="750" loading="lazy" alt="Eswar and Akshitha face to face, smiling, in front of fairy lights">
+    <div>
+      <h2>See you in <em>Bandar.</em></h2>
+      <p>Eswar &amp; Akshitha · Sunday, 27 December 2026 · Machilipatnam</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Countdown to the sumuhurtham: 28 Dec 2026, 03:08 IST (night of Sunday the 27th). */
+(function(){
+  var target = Date.parse("2026-12-28T03:08:00+05:30");
+  var el = {d:document.getElementById("cd-d"),h:document.getElementById("cd-h"),m:document.getElementById("cd-m"),s:document.getElementById("cd-s")};
+  function pad(n){return String(n).padStart(2,"0");}
+  function tick(){
+    var diff = Math.max(0, target - Date.now());
+    var s = Math.floor(diff/1000);
+    el.d.textContent = Math.floor(s/86400);
+    el.h.textContent = pad(Math.floor(s%86400/3600));
+    el.m.textContent = pad(Math.floor(s%3600/60));
+    el.s.textContent = pad(s%60);
+  }
+  tick(); setInterval(tick, 1000);
+})();
+
+/* Scroll reveal */
+(function(){
+  var items = document.querySelectorAll(".rv");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches){
+    items.forEach(function(e){e.classList.add("in");}); return;
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} });
+  }, {rootMargin:"0px 0px -8% 0px", threshold:.08});
+  items.forEach(function(e){io.observe(e);});
+})();
+
+/* Placeholder map links: block navigation until filled */
+document.querySelectorAll('a[aria-disabled="true"]').forEach(function(a){
+  a.addEventListener("click", function(e){ e.preventDefault(); });
+});
+
+</script>
+</body>
+</html>

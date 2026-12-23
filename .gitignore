@@ -1,0 +1,8 @@
+# Publish only the site: index.html, invite.html, images/
+/*
+!/.gitignore
+!/index.html
+!/invite.html
+!/images/
+.DS_Store
+!/.nojekyll
